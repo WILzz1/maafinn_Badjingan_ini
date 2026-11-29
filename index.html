@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maafin Aku Ya...</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page-wrapper">
+    <!-- KOLOM KIRI / ATAS: 8 Kotak & Fitur Swap Long Text -->
+    <section class="letter-card">
+      <div class="top-header-row">
+        <div>
+          <h1 id="mainTitle">Maafin aku atas semuanya...</h1>
+          <p class="subtitle" id="subTitle">Baca pelan-pelan ya, ini semua tulus dari aku.</p>
+        </div>
+      </div>
+
+      <!-- Tombol Swap Mode: 8 Kotak vs 1 Long Text Utuh -->
+      <div class="mode-swap-bar" role="tablist" aria-label="Pilih mode baca">
+        <button type="button" class="swap-tab active" id="tabBoxes" role="tab" aria-selected="true">
+          8 Kotak (1–8)
+        </button>
+        <button type="button" class="swap-tab" id="tabLongText" role="tab" aria-selected="false">
+          1 Long Text Utuh
+        </button>
+      </div>
+
+      <!-- MODE 1: 8 Kotak Long Text (Bisa di-swipe di HP atau klik tombol/angka) -->
+      <div class="mode-panel active" id="panelBoxes">
+        <div class="card-top-bar">
+          <span class="badge" id="pageBadge">Kotak 1 dari 8</span>
+          <div class="page-dots" id="pageDots"></div>
+        </div>
+
+        <div class="long-text-box" id="longTextBox">
+          <h2 class="box-heading" id="boxHeading"></h2>
+          <p class="box-paragraph" id="boxParagraph"></p>
+        </div>
+
+        <p class="swipe-hint">← Geser (swipe) kotak ke kiri/kanan atau pakai tombol di bawah →</p>
+
+        <div class="pager-controls">
+          <button type="button" class="nav-btn" id="prevPageBtn">← Sebelumnya</button>
+          <button type="button" class="nav-btn primary" id="nextPageBtn">Selanjutnya →</button>
+        </div>
+      </div>
+
+      <!-- MODE 2: 1 Long Text Utuh (Dalam Fitur Swap) -->
+      <div class="mode-panel" id="panelLongText">
+        <div class="card-top-bar">
+          <span class="badge">Satu Long Text Lengkap</span>
+          <button type="button" class="mini-swap-btn" id="quickBackToBoxes">
+            Kembali ke 8 Kotak
+          </button>
+        </div>
+
+        <div class="single-longtext-box" id="singleLongTextContainer">
+          <!-- Paragraf diisi otomatis dari SINGLE_LONG_TEXT di script.js -->
+        </div>
+      </div>
+
+      <div class="signature-box">
+        <span>Dengan segala penyesalan dan sayangku,</span>
+        <strong id="senderName">Untuk kamu, selalu.</strong>
+      </div>
+    </section>
+
+    <!-- KOLOM KANAN / BAWAH: Bubble Chat -->
+    <section class="chat-card">
+      <div class="chat-header">
+        <div class="chat-avatar">♥</div>
+        <div class="chat-info">
+          <h2 id="partnerName">Untuk Kamu</h2>
+          <span class="status" id="typingStatus">Sedang mengetik...</span>
+        </div>
+        <button type="button" class="replay-btn" id="replayBtn" title="Putar ulang chat">
+          Ulangi
+        </button>
+      </div>
+
+      <div class="chat-body" id="chatBody"></div>
+
+      <div class="chat-footer">
+        <button type="button" class="forgive-btn" id="forgiveBtn">
+          Aku sudah baca semuanya ❤️
+        </button>
+        <p class="response-note" id="responseNote"></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
